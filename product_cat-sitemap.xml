@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This sitemap was dynamically generated on August 22, 2025 at 6:37 pm by All in One SEO v4.8.2 - the original SEO plugin for WordPress. -->
+
+<?xml-stylesheet type="text/xsl" href="default-sitemap.xsl?sitemap=product_cat"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+	xmlns:xhtml="http://www.w3.org/1999/xhtml"
+	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+	<url>
+		<loc><![CDATA[/product-category/eye-glasses/]]></loc>
+		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[monthly]]></changefreq>
+		<priority><![CDATA[0.3]]></priority>
+		<image:image>
+			<image:loc><![CDATA[wp-content/uploads/2024/09/Untitled-1200-x-630-px-800-x-800-px-23.png]]></image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/product-category/trendy-glasses/]]></loc>
+		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[monthly]]></changefreq>
+		<priority><![CDATA[0.3]]></priority>
+		<image:image>
+			<image:loc><![CDATA[wp-content/uploads/2024/09/Untitled-1200-x-630-px-800-x-800-px-2.png]]></image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/product-category/sport-glasses/]]></loc>
+		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[monthly]]></changefreq>
+		<priority><![CDATA[0.3]]></priority>
+		<image:image>
+			<image:loc><![CDATA[wp-content/uploads/2024/09/Untitled-1200-x-630-px-800-x-800-px-14.png]]></image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/product-category/sun-glasses/]]></loc>
+		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[monthly]]></changefreq>
+		<priority><![CDATA[0.3]]></priority>
+		<image:image>
+			<image:loc><![CDATA[wp-content/uploads/2024/09/Untitled-1200-x-630-px-800-x-800-px-4.png]]></image:loc>
+		</image:image>
+	</url>
+</urlset>
